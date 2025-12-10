@@ -1,0 +1,12 @@
+{
+  "name": "math-operations-module",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "calculator.js",
+  "scripts": {
+    "test": "node calculator.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
